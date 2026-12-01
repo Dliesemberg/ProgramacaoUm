@@ -1,36 +1,84 @@
-<section>
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
+
+<section class="pagina-inicial">
     <div class="container">
-        <h1 id="titulo">Seja muito bem-vindo neste site!</h1>
-        <p id="intro">
-            Aqui você adiciona uma resenha que sirva de apresentação para seu aplicativo web.
-            <a href="contatos" target="_blank">clique aqui.</a>
-        </p> 
-        <h2>
-            Informações que você poderá encontrar neste site
-        </h2>
-        <p>   
-           <strong>Adicione uma história fictícia sobre o site:</strong> Com o propósito de facilitar o acesso da história do site.
-           Adicione informações sobre você e outras coisas que façam às pessoas querer ler essa seção.
-        </p>
-        <p>
-            <strong>Curiosidades:</strong> Para facilitar informações sobre suas curiosidades e outras informações 
-            relevantes.
-        </p>
-        <p>
-            <strong>Outras informações:</strong> Outras informações de interesse geral, poderão ser disponibilizada através desta seção.
-        </p>
-        <p>
-            Fique atento às publicações peiodicas deste site para ficar por dentro das informações mais relevantes nesta comunidade.
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure 
-            dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat
-            non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Lorem ipsum dolor sit amet, consectetur 
-            adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis 
-            nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit 
-            in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in 
-            culpa qui officia deserunt mollit anim id est laborum. Duis aute irure dolor in reprehenderit osçsdadsfonosdnfnoidsfgnpsdf
-            in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in 
-            culpa qui officia deserunt mollit anim id est laborum sd´pppfpkgok dçfsgmpm çpfogp sdfgdfg sdfgsdfgsdf.
-        </p>
+
+        <div class="hero-inicial">
+            <span class="etiqueta">âœ¦ UM ESPAÃ‡O PARA COMPARTILHAR</span>
+
+            <h1>Ideias que merecem<br>ser compartilhadas.</h1>
+
+            <p>
+                Bem-vindo ao nosso espaÃ§o! Aqui vocÃª encontra notÃ­cias,
+                artigos e projetos desenvolvidos por pessoas que gostam
+                de aprender, criar e compartilhar conhecimento.
+            </p>
+
+            <a href="postagens" class="btn btn-primary">
+                Explorar publicaÃ§Ãµes â†’
+            </a>
+        </div>
+
+        <div class="secao-informacoes">
+            <span class="etiqueta">DESCUBRA</span>
+            <h2>O que vocÃª encontra por aqui?</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span>âœ¦ 01</span>
+                            <h3 class="card-title mt-3">NotÃ­cias e artigos</h3>
+                            <p class="card-text">
+                                Explore publicaÃ§Ãµes, acompanhe novidades
+                                e descubra conteÃºdos interessantes.
+                            </p>
+                            <a href="postagens">Ver publicaÃ§Ãµes â†’</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span>âœ¦ 02</span>
+                            <h3 class="card-title mt-3">Projetos</h3>
+                            <p class="card-text">
+                                ConheÃ§a trabalhos, ideias e iniciativas
+                                compartilhadas pela comunidade.
+                            </p>
+                            <a href="listaProjeto">Conhecer projetos â†’</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <span>âœ¦ 03</span>
+                            <h3 class="card-title mt-3">Compartilhe</h3>
+                            <p class="card-text">
+                                Apresente suas ideias e contribua
+                                com novos conhecimentos.
+                            </p>
+                            <a href="contatos">Saiba mais â†’</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mensagem-final">
+            <h2>Boas ideias crescem quando sÃ£o compartilhadas.</h2>
+            <p>
+                Explore, descubra, participe e faÃ§a parte dessa
+                comunidade de conhecimento.
+            </p>
+            <a href="contatos" class="btn btn-primary">
+                Entre em contato
+            </a>
+        </div>
+
     </div>
+    
 </section>

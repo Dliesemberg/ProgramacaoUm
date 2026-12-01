@@ -1,58 +1,984 @@
-@charset "UTF-8";
 
-/*@import url('https://fonts.googleapis.com/css2?family=Sedan+SC&display=swap');*/
+/* ========================================
+   PORTFOLIO 1 — TEMA CREAM
+   Estilo criativo, editorial e moderno
+======================================== */
 
-* {
-    padding: 0px;
-    margin: 0px;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap');
+
+:root {
+    --cream: #F6F0E6;
+    --paper: #FFFCF6;
+    --white: #FFFFFF;
+    --brown: #49382D;
+    --brown-light: #806B59;
+    --caramel: #B58B62;
+    --sage: #A6AA91;
+    --sage-light: #E6E8DC;
+    --border: #E8DED0;
+    --shadow: 0 12px 35px rgba(73, 56, 45, 0.08);
 }
 
-html, body {
-    height: 100%; /* Isso vai garantir que o body ocupe toda a altura da tela */
+* {
+    box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    /*font-family: "Sedan SC", serifa;*/
-    font-size: 1.15em;
-    text-align: justify;
-    display: flex;
-    flex-direction: column;
-    min-height: 100%; /* Garante que o body ocupe toda a altura da janela */
+    background: var(--cream);
+    color: var(--brown);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+    margin: 0;
 }
 
-h1{
-    margin-top: 12px
+::selection {
+    background: var(--caramel);
+    color: white;
 }
 
-h1#titulo {
-    padding-top: 15px;
+/* CABEÇALHO */
+
+header {
+    padding: 18px 0;
 }
 
-p {
-    text-indent: 30px;
+header .container {
+    max-width: 1180px;
 }
 
-p#intro {
-    padding-top: 7px;
+.navbar {
+    background: var(--paper) !important;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 12px 20px;
+    box-shadow: var(--shadow);
 }
 
-.alert-success{
-    margin-top: 20px;
+.navbar-brand img {
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.navbar-nav {
+    gap: 8px;
+}
+
+.nav-link {
+    color: var(--brown-light) !important;
+    font-weight: 600;
+    border-radius: 10px;
+    padding: 10px 14px !important;
+    transition: .25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background: var(--sage-light);
+    color: var(--brown) !important;
+}
+
+.dropdown-menu {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 10px;
+    box-shadow: var(--shadow);
+    background: var(--paper);
+}
+
+.dropdown-item {
+    color: var(--brown);
+    border-radius: 8px;
+    padding: 9px 12px;
+}
+
+.dropdown-item:hover {
+    background: var(--sage-light);
+    color: var(--brown);
+}
+
+/* CONTEÚDO */
+
+.container {
+    max-width: 1120px;
+}
+
+body > .container,
+body > section,
+section .container {
+    padding-top: 35px;
+    padding-bottom: 45px;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
     margin-bottom: 20px;
 }
 
-footer {
-    background-color: #0d5820;
-    color: white;
-    font-weight: bolder;
-    text-align: center;
-    font-size: 0.69em;
-    padding: 18px;
-    line-height: 1.9em;
-    margin-top: auto; /* Faz o footer ir para o fundo da página */
+h2 {
+    font-size: 2rem;
+    margin: 30px 0 18px;
 }
 
-form{
+h3 {
+    font-size: 1.5rem;
+}
+
+p {
+    color: var(--brown-light);
+    line-height: 1.85;
+}
+
+a {
+    color: var(--caramel);
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+a:hover {
+    color: var(--brown);
+}
+
+/* CARDS E ARTIGOS */
+
+.card,
+article,
+.border.rounded {
+    background: var(--paper) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 20px !important;
+    box-shadow: var(--shadow);
+    padding: 24px !important;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.card:hover,
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 38px rgba(73, 56, 45, .12);
+}
+
+.card-title {
+    color: var(--brown);
+    font-family: 'Playfair Display', serif;
+}
+
+.card-text {
+    color: var(--brown-light);
+}
+
+/* BOTÕES */
+
+.btn {
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 700;
+    border: none;
+    transition: .25s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary,
+.btn-success {
+    background: var(--brown) !important;
+    color: white !important;
+}
+
+.btn-primary:hover,
+.btn-success:hover {
+    background: var(--caramel) !important;
+}
+
+.btn-secondary {
+    background: var(--sage-light) !important;
+    color: var(--brown) !important;
+}
+
+.btn-danger {
+    background: #B96E5D !important;
+    color: white !important;
+}
+
+/* FORMULÁRIOS */
+
+form {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: var(--shadow);
+    margin: 25px 0;
+}
+
+.form-label {
+    color: var(--brown);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-control,
+.form-select {
+    background: #FFFEFB;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 12px 15px;
+    color: var(--brown);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--caramel);
+    box-shadow: 0 0 0 3px rgba(181, 139, 98, .15);
+}
+
+/* TABELAS */
+
+.table {
+    background: var(--paper);
+    border-radius: 14px;
+    overflow: hidden;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background: var(--sage-light) !important;
+    color: var(--brown) !important;
+    padding: 16px;
+    border-color: var(--border);
+}
+
+.table tbody td {
+    background: var(--paper);
+    color: var(--brown-light);
+    padding: 14px;
+    border-color: var(--border);
+}
+
+.table-dark,
+.table-dark th,
+.table-dark td {
+    --bs-table-bg: var(--paper);
+    --bs-table-color: var(--brown);
+    --bs-table-border-color: var(--border);
+}
+
+/* ALERTAS */
+
+.alert {
+    border: none;
+    border-radius: 13px;
+    padding: 16px 20px;
+}
+
+.alert-success {
+    background: #E7EDE1;
+    color: #526B4D;
+}
+
+.alert-danger {
+    background: #F7E5E0;
+    color: #984D42;
+}
+
+.alert-info {
+    background: #E9E9DF;
+    color: var(--brown);
+}
+
+/* IMAGENS */
+
+img {
+    max-width: 100%;
+}
+
+.img-fluid {
+    border-radius: 15px;
+}
+
+/* MODAIS */
+
+.modal-content {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+}
+
+.modal-header,
+.modal-footer {
+    border-color: var(--border);
+}
+
+/* RODAPÉ */
+
+footer {
+    background: var(--brown);
+    color: var(--cream);
+    padding: 30px 15px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+footer p {
+    color: #E8DED0;
+    margin: 5px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+    header {
+        padding: 10px;
+    }
+
+    .navbar {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    .container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .table {
+        font-size: .85rem;
+    }
+}
+
+
+/* PÁGINA INICIAL */
+
+.hero-inicial {
+    background: var(--paper);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    padding: clamp(35px, 7vw, 85px);
+    margin-top: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-inicial::after {
+    content: "✳";
+    position: absolute;
+    right: 7%;
+    top: 10%;
+    font-size: 130px;
+    color: var(--sage-light);
+    opacity: .8;
+}
+
+.hero-inicial h1 {
+    position: relative;
+    z-index: 1;
+    max-width: 650px;
+}
+
+.hero-inicial p {
+    max-width: 570px;
+    margin: 20px 0 28px;
+}
+
+.etiqueta {
+    color: var(--caramel);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.secao-informacoes {
+    padding: 65px 0;
+}
+
+.secao-informacoes .card {
+    min-height: 240px;
+}
+
+.secao-informacoes .card-body > span {
+    color: var(--caramel);
+    font-weight: 800;
+}
+
+.mensagem-final {
+    background: var(--sage-light);
+    border-radius: 25px;
+    padding: 45px;
+    text-align: center;
     margin-bottom: 30px;
 }
+
+.mensagem-final p {
+    max-width: 550px;
+    margin: 15px auto 25px;
+}
+
+/* =================================
+   IDENTIDADE VISUAL - PORTFOLIO
+   Tema creme e criativo
+================================= */
+
+:root {
+    --creme: #f8f3e9;
+    --creme-escuro: #eee4d5;
+    --marrom: #514236;
+    --marrom-claro: #8b7763;
+    --terracota: #bd8067;
+    --branco: #fffdf9;
+    --borda: #e8ddcf;
+}
+
+body {
+    background-color: var(--creme);
+    color: var(--marrom);
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Conteúdo das páginas */
+
+main, .conteudo, .container-pagina {
+    padding-top: 45px;
+    padding-bottom: 55px;
+}
+
+h1, h2, h3 {
+    color: var(--marrom);
+    font-family: 'Playfair Display', serif;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 22px;
+}
+
+/* Formulários */
+
+form {
+    background: var(--branco);
+    padding: 30px;
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    max-width: 850px;
+    margin-bottom: 30px;
+}
+
+label {
+    color: var(--marrom);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+input, textarea, select {
+    background-color: #fffdfa !important;
+    border: 1px solid var(--borda) !important;
+    border-radius: 10px !important;
+    padding: 11px 14px !important;
+    color: var(--marrom) !important;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: var(--terracota) !important;
+    box-shadow: 0 0 0 3px rgba(189,128,103,.15) !important;
+}
+
+/* Botões */
+
+.btn-primary {
+    background-color: var(--terracota) !important;
+    border-color: var(--terracota) !important;
+    color: white !important;
+    border-radius: 30px !important;
+    padding: 11px 24px !important;
+    transition: .2s;
+}
+
+.btn-primary:hover {
+    background-color: var(--marrom) !important;
+    border-color: var(--marrom) !important;
+}
+
+.btn-secondary {
+    background-color: var(--creme-escuro) !important;
+    border-color: var(--creme-escuro) !important;
+    color: var(--marrom) !important;
+    border-radius: 30px !important;
+}
+
+/* Cartões */
+
+.card {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(81,66,54,.05);
+    transition: transform .2s, box-shadow .2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(81,66,54,.09);
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-title {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Tabelas */
+
+table {
+    background-color: var(--branco);
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: var(--creme-escuro);
+    color: var(--marrom);
+}
+
+table td, table th {
+    padding: 14px !important;
+    border-color: var(--borda) !important;
+}
+
+/* Links */
+
+a {
+    color: var(--terracota);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--marrom);
+}
+
+/* Alertas */
+
+.alert {
+    border-radius: 12px;
+    border: none;
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    main, .conteudo, .container-pagina {
+        padding-top: 25px;
+    }
+}
+
+/* CABEÇALHO E MENU */
+
+.cabecalho-site {
+    background-color: #f8f3e9;
+    padding: 18px 0;
+}
+
+.navbar-creme {
+    background-color: #fffdf9;
+    border: 1px solid #e8ddcf;
+    border-radius: 18px;
+    padding: 12px 20px;
+    box-shadow: 0 4px 15px rgba(81, 66, 54, 0.05);
+}
+
+.navbar-creme .navbar-brand img {
+    object-fit: contain;
+}
+
+.navbar-creme .nav-link {
+    color: #514236 !important;
+    font-weight: 600;
+    padding: 10px 15px !important;
+    transition: color 0.2s;
+}
+
+.navbar-creme .nav-link:hover {
+    color: #bd8067 !important;
+}
+
+.navbar-creme .dropdown-menu {
+    background-color: #fffdf9;
+    border: 1px solid #e8ddcf;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+.navbar-creme .dropdown-item {
+    color: #514236;
+    border-radius: 8px;
+    padding: 10px 12px;
+}
+
+.navbar-creme .dropdown-item:hover {
+    background-color: #f8f3e9;
+    color: #bd8067;
+}
+
+.navbar-creme .dropdown-divider {
+    border-color: #e8ddcf;
+}
+
+/* PÁGINA DE POSTAGENS */
+
+.pagina-postagens {
+    padding: 55px 0 75px;
+}
+
+.titulo-pagina {
+    margin-bottom: 40px;
+}
+
+.titulo-pagina h1 {
+    font-size: 2.8rem;
+    margin: 12px 0;
+}
+
+.titulo-pagina p {
+    color: #8b7763;
+}
+
+.grade-postagens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card-postagem {
+    background: #fffdf9;
+    border: 1px solid #e8ddcf;
+    border-radius: 18px;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.card-postagem:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(81,66,54,.08);
+}
+
+.imagem-postagem {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.conteudo-postagem {
+    padding: 25px;
+}
+
+.conteudo-postagem h2 {
+    font-size: 1.5rem;
+    margin: 12px 0;
+}
+
+.texto-postagem {
+    color: #6f6256;
+    line-height: 1.7;
+    white-space: pre-line;
+}
+
+.informacoes-postagem {
+    border-top: 1px solid #e8ddcf;
+    margin-top: 20px;
+    padding-top: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: #8b7763;
+    font-size: .85rem;
+}
+
+.estado-vazio {
+    background: #fffdf9;
+    border: 1px solid #e8ddcf;
+    border-radius: 18px;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+.estado-vazio > span {
+    font-size: 2.5rem;
+    color: #bd8067;
+}
+
+.estado-vazio p {
+    color: #8b7763;
+}
+
+@media (max-width: 600px) {
+    .titulo-pagina h1 {
+        font-size: 2rem;
+    }
+}
+
+/* MINHAS POSTAGENS */
+
+.area-nova-postagem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.area-nova-postagem h2 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.area-nova-postagem p {
+    color: #8b7763;
+    margin: 0;
+}
+
+.tabela-container {
+    background: #fffdf9;
+    border: 1px solid #e8ddcf;
+    border-radius: 16px;
+    padding: 12px;
+    overflow-x: auto;
+}
+
+.tabela-publicacoes {
+    margin: 0;
+    vertical-align: middle;
+}
+
+.tabela-publicacoes th {
+    padding: 16px !important;
+    white-space: nowrap;
+}
+
+.tabela-publicacoes td {
+    padding: 16px !important;
+}
+
+.status-publicacao {
+    display: inline-block;
+    background: #f1e8dc;
+    color: #795e49;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: .85rem;
+}
+
+.acoes-publicacao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form-excluir {
+    display: inline;
+    padding: 0;
+    margin: 0;
+    border: none;
+    background: transparent;
+}
+
+.btn-danger {
+    border-radius: 30px !important;
+}
+
+@media (max-width: 650px) {
+    .area-nova-postagem {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* FORMULÁRIO DE PUBLICAÇÃO */
+
+.formulario-publicacao {
+    max-width: 850px;
+    background: #fffdf9;
+    border: 1px solid #e8ddcf;
+    border-radius: 20px;
+    padding: 35px;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 20px rgba(81,66,54,.04);
+}
+
+.cabecalho-formulario {
+    border-bottom: 1px solid #e8ddcf;
+    margin-bottom: 28px;
+    padding-bottom: 18px;
+}
+
+.cabecalho-formulario h2 {
+    font-size: 1.6rem;
+}
+
+.cabecalho-formulario p,
+.texto-ajuda {
+    color: #8b7763;
+}
+
+.formulario-publicacao form {
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    max-width: none;
+}
+
+.formulario-publicacao textarea {
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.texto-ajuda {
+    display: block;
+    margin-top: 8px;
+}
+
+.botoes-formulario {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+    .formulario-publicacao {
+        padding: 22px;
+    }
+}
+
+<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
+<%@ page import="model.Postagem" %>
+
+<%
+    Postagem postagem = (Postagem) request.getAttribute("postagem");
+
+    if (postagem == null) {
+        response.sendRedirect("minhasPostagens");
+        return;
+    }
+%>
+
+<jsp:include page="header.jsp" />
+
+<main class="pagina-postagens">
+    <div class="container">
+
+        <section class="titulo-pagina">
+            <span class="etiqueta">✦ SEU ESPAÇO</span>
+            <h1>Editar postagem</h1>
+            <p>Atualize seu conteúdo e deixe sua publicação ainda melhor.</p>
+        </section>
+
+        <div class="formulario-publicacao">
+
+            <div class="cabecalho-formulario">
+                <h2>Edite sua publicação</h2>
+                <p>Faça as alterações necessárias nos campos abaixo.</p>
+            </div>
+
+            <form action="editarPostagem"
+                  method="post"
+                  enctype="multipart/form-data">
+
+                <input type="hidden"
+                       name="id"
+                       value="<%= postagem.getId() %>">
+
+                <div class="mb-4">
+                    <label class="form-label" for="titulo">
+                        Título da publicação
+                    </label>
+
+                    <input class="form-control"
+                           type="text"
+                           id="titulo"
+                           name="titulo"
+                           maxlength="180"
+                           value="<%= postagem.getTitulo() %>"
+                           required>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label" for="conteudo">
+                        Conteúdo
+                    </label>
+
+                    <textarea class="form-control"
+                              id="conteudo"
+                              name="conteudo"
+                              rows="9"
+                              required><%= postagem.getConteudo() %></textarea>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label" for="imagem">
+                        Nova imagem
+                    </label>
+
+                    <input class="form-control"
+                           type="file"
+                           id="imagem"
+                           name="imagem"
+                           accept=".jpg,.jpeg,.png,.gif">
+
+                    <small class="texto-ajuda">
+                        Formatos aceitos: JPG, PNG ou GIF.
+                        Se não quiser trocar a imagem, deixe o campo vazio.
+                    </small>
+                </div>
+
+                <div class="botoes-formulario">
+                    <button class="btn btn-primary" type="submit">
+                        Salvar alterações →
+                    </button>
+
+                    <a class="btn btn-secondary" href="minhasPostagens">
+                        Cancelar
+                    </a>
+                </div>
+
+            </form>
+        </div>
+
+    </div>
+</main>
+
+<jsp:include page="footer.jsp" />
+
+
